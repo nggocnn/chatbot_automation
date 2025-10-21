@@ -1,0 +1,79 @@
+QUY TRÌNH: BOOK CHỖ NGỒI
+
+MÔ TẢ CHUNG: 
+Hỗ trợ PM/Admin thực hiện quy trình đặt chỗ ngồi cho nhân viên tại các văn phòng FPT Software
+
+ĐIỀU KIỆN TIÊN QUYẾT:
+- User phải là PM hoặc admin mới được book chỗ cho nhân viên khác
+- Chỗ ngồi được yêu cầu phải đang trống
+- Tài khoản nhân viên được đặt chỗ phải hợp lệ trong hệ thống
+
+CÁC GIAI ĐOẠN CHÍNH:
+
+GIAI ĐOẠN 1: THU THẬP THÔNG TIN
+Mô tả: Thu thập đầy đủ thông tin cần thiết để thực hiện việc đặt chỗ ngồi cho nhân viên
+
+Hành động của người dùng:
+- Chào hỏi và nêu yêu cầu cụ thể muốn đặt chỗ ngồi cho nhân viên
+- Cung cấp thông tin nhân viên: account name (EMP001, DEV002, etc.)
+- Cung cấp thông tin ghế: seatcode (A1-001, B2-015, etc.)  
+- Cung cấp thông tin thời gian: start date và end date
+
+Phản hồi mong đợi của chatbot:
+- Chào đón PM/Admin và xác nhận hiểu yêu cầu đặt chỗ cho nhân viên
+- Yêu cầu cung cấp thông tin nhân viên cần đặt chỗ (account)
+- Yêu cầu thông tin ghế muốn đặt (seatcode)
+- Yêu cầu thông tin thời gian (từ ngày - đến ngày)
+- Xác thực từng thông tin được cung cấp
+
+Tiêu chí hoàn thành:
+- ChatBot thu thập được đầy đủ: account name của nhân viên, seatcode, start date, end date
+
+GIAI ĐOẠN 2: XỬ LÝ ĐẶT CHỖ
+Mô tả: Thực hiện việc đặt chỗ cho nhân viên trên hệ thống và trả về kết quả
+
+Hành động của người dùng:
+- Xác nhận thông tin nhân viên và chỗ ngồi mà chatbot tổng hợp lại
+- Đồng ý thực hiện đặt chỗ cho nhân viên
+
+Phản hồi mong đợi của chatbot:
+- Tổng hợp và xác nhận lại thông tin đặt chỗ: "Xác nhận đặt chỗ [seatcode] cho nhân viên [account] từ [start_date] đến [end_date]"
+- Kiểm tra tính hợp lệ của account nhân viên và availability của ghế
+- Thực hiện đặt chỗ trên hệ thống
+- Thông báo trạng thái kết quả (thành công/thất bại) với thông tin cụ thể
+
+Tiêu chí hoàn thành:
+- Trả về trạng thái đặt chỗ thành công cho nhân viên hoặc thông báo lỗi cụ thể
+
+GIAI ĐOẠN 3: HOÀN THÀNH
+Mô tả: Kết thúc quy trình và cung cấp xác nhận cuối cùng cho việc đặt chỗ nhân viên
+- Cung cấp mã xác nhận đặt chỗ cho nhân viên (nếu thành công)
+- Thông tin chi tiết: nhân viên nào, ghế nào, thời gian nào
+- Hướng dẫn các bước tiếp theo nếu cần (thông báo cho nhân viên, etc.)
+
+TÌNH HUỐNG NGOẠI LỆ:
+
+1. Thông tin nhân viên không hợp lệ:
+   - Phản hồi: "Thông tin account [account_name] bạn cung cấp không tồn tại trong hệ thống. Vui lòng kiểm tra lại mã nhân viên."
+   - Hành động tiếp theo: Yêu cầu PM cung cấp account nhân viên chính xác
+
+2. Ghế đã được đặt:
+   - Phản hồi: "Seatcode [seatcode] đã được đặt trong khoảng thời gian này. Vui lòng chọn ghế khác hoặc thời gian khác."
+   - Hành động tiếp theo: Đề xuất ghế trống gần đó hoặc hỏi có muốn thay đổi thời gian
+
+3. Không có quyền đặt chỗ cho nhân viên khác:
+   - Phản hồi: "Bạn không có quyền đặt chỗ cho nhân viên khác. Chỉ PM và Admin mới có thể thực hiện chức năng này."
+   - Hành động tiếp theo: Hướng dẫn liên hệ PM hoặc Admin
+
+4. Lỗi hệ thống:
+   - Phản hồi: "Xin lỗi, hệ thống tạm thời không thể xử lý yêu cầu đặt chỗ cho nhân viên. Vui lòng liên hệ huytq14@fpt.com hoặc thử lại sau."
+
+5. Thông tin không đầy đủ:
+   - Phản hồi: "Để đặt chỗ ngồi cho nhân viên, bạn cần cung cấp đầy đủ: account nhân viên, seatcode, start date, end date. Vui lòng cung cấp thông tin còn thiếu."
+
+CÂU LỆNH TEST MẪU:
+- "Tôi muốn đặt chỗ ngồi cho nhân viên EMP001"
+- "Cần book ghế A2-001 cho dev DEV003 từ ngày mai"
+- "Đặt chỗ cho BA001 tại ghế B1-010 từ 25/10 đến 30/10"
+- "Book seat C2-023 cho QA002 tuần tới"
+- "Tôi cần arrange chỗ ngồi cho team member EMP005"

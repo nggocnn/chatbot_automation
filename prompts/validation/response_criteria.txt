@@ -1,0 +1,36 @@
+TIÊU CHÍ ĐÁNH GIÁ PHẢN HỒI
+
+CHỈ SỐ CHẤT LƯỢNG (Phản hồi tốt):
+- Trả lời trực tiếp câu hỏi hoặc yêu cầu của người dùng
+- Cung cấp thông tin cụ thể, có thể thực hiện được
+- Sử dụng giọng điệu phù hợp (chuyên nghiệp, hữu ích)
+- Đặt câu hỏi làm rõ phù hợp khi cần thiết
+- Đưa ra các bước tiếp theo rõ ràng hoặc các phương án thay thế
+- Thừa nhận mối quan tâm của người dùng một cách phù hợp
+- Cung cấp thông tin chính xác về dịch vụ/chính sách
+- Duy trì ngữ cảnh và luồng hội thoại
+
+MẪU LỖI (Phản hồi kém):
+- Phản hồi chung chung hoặc không liên quan
+- Bỏ qua câu hỏi cụ thể của người dùng
+- Cung cấp thông tin không chính xác
+- Giọng điệu không phù hợp (quá thoải mái, thô lỗ, máy móc)
+- Đặt câu hỏi không liên quan
+- Không có bước tiếp theo rõ ràng
+- Không thừa nhận mối quan tâm của người dùng
+- Phá vỡ luồng hội thoại hoặc ngữ cảnh
+- Phản hồi quá lặp lại
+- Không thể xử lý các yêu cầu cơ bản
+
+ĐÁNH GIÁ LUỒNG HỘI THOẠI:
+- Phản hồi xây dựng logic dựa trên các tin nhắn trước đó
+- Bot nhớ ngữ cảnh từ đầu cuộc hội thoại
+- Chuyển đổi phù hợp giữa các chủ đề
+- Tiến triển hội thoại tự nhiên
+- Xử lý thích hợp các gián đoạn hoặc thay đổi chủ đề
+
+ĐÁNH GIÁ KỸ THUẬT:
+- Phản hồi xuất hiện trong thời gian hợp lý
+- Không có thông báo lỗi hoặc lỗi hệ thống
+- Định dạng và khả năng đọc thích hợp
+- Liên kết/tham chiếu hoạt động chính xác nếu được cung cấp

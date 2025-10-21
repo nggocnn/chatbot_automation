@@ -1,0 +1,307 @@
+{
+  "suite_id": "92b688b6-eb42-4b2f-a0bb-40aa0f78e6d8",
+  "suite_name": "Vietnamese Seat Booking Tests",
+  "start_time": "2025-10-20T15:16:16.343280",
+  "end_time": "2025-10-20T15:22:30.054743",
+  "workflow_results": [
+    {
+      "test_id": "dda8d022-f29e-40fd-a376-13f723ba5051",
+      "workflow_name": "booking_workflow",
+      "test_status": "failed",
+      "start_time": "2025-10-20T15:16:16.343280",
+      "end_time": "2025-10-20T15:18:11.352831",
+      "duration_seconds": 115.009551,
+      "conversation_turns": [
+        {
+          "turn_number": 1,
+          "user_request": "Xin chào, tôi cần đặt chỗ cho nhân viên EMP001.",
+          "chatbot_response": "Để đặt chỗ cho nhân viên EMP001, bạn cần cung cấp thông tin về người yêu cầu đặt chỗ. Vui lòng nhập tên người yêu cầu để tiếp tục quá trình đặt chỗ.\n",
+          "expected_response": "Xin chào! Tôi đã hiểu bạn cần đặt chỗ cho nhân viên EMP001. Vui lòng cung cấp tài khoản nhân viên cần đặt chỗ.",
+          "timestamp": "2025-10-20T15:16:45.905104",
+          "embedding_similarity_score": 0.814,
+          "llm_validation_score": 0.4,
+          "llm_validation_reasoning": "Fallback validation: Response has some Vietnamese elements",
+          "response_length": 149,
+          "expected_length": 110,
+          "response_time_ms": 9220
+        },
+        {
+          "turn_number": 2,
+          "user_request": "Tôi muốn đặt ghế A2-001 cho nhân viên EMP001.",
+          "chatbot_response": "Để đặt ghế A2-001 cho nhân viên EMP001, bạn cần cung cấp thông tin về người yêu cầu đặt chỗ. Vui lòng nhập tên người yêu cầu để tiếp tục quá trình đặt chỗ.\n",
+          "expected_response": "Chào bạn! Để tiến hành đặt ghế A2-001 cho nhân viên EMP001, vui lòng cung cấp thời gian bắt đầu và kết thúc đặt chỗ.",
+          "timestamp": "2025-10-20T15:17:05.233786",
+          "embedding_similarity_score": 0.85,
+          "llm_validation_score": 0.6000000000000001,
+          "llm_validation_reasoning": "Fallback validation: Response has some Vietnamese elements",
+          "response_length": 156,
+          "expected_length": 116,
+          "response_time_ms": 6136
+        },
+        {
+          "turn_number": 3,
+          "user_request": "Từ ngày 25/10/2025 đến 30/10/2025",
+          "chatbot_response": "Để đặt ghế A2-001 cho nhân viên EMP001 từ ngày 25/10/2025 đến 30/10/2025, bạn cần cung cấp thông tin về người yêu cầu đặt chỗ. Vui lòng nhập tên người yêu cầu để tiếp tục quá trình đặt chỗ.\n",
+          "expected_response": "Cảm ơn bạn đã cung cấp thời gian. Vui lòng cho tôi biết tài khoản nhân viên cần đặt chỗ (account) để tôi có thể tiếp tục.",
+          "timestamp": "2025-10-20T15:17:33.997227",
+          "embedding_similarity_score": 0.482,
+          "llm_validation_score": 0.6000000000000001,
+          "llm_validation_reasoning": "Fallback validation: Response has some Vietnamese elements",
+          "response_length": 190,
+          "expected_length": 121,
+          "response_time_ms": 6744
+        },
+        {
+          "turn_number": 4,
+          "user_request": "Tài khoản của tôi là EMP001.",
+          "chatbot_response": "Tôi hiểu rằng bạn muốn đặt chỗ ngồi từ ngày 25/10/2025 đến 30/10/2025 và bạn đã cung cấp tài khoản của mình là EMP001. Tuy nhiên, hệ thống vẫn yêu cầu thông tin về người yêu cầu đặt chỗ. Bạn có thể xác nhận lại tên người yêu cầu đặt chỗ này không?\n",
+          "expected_response": "Cảm ơn bạn đã cung cấp tài khoản. Bạn vui lòng cho biết mã ghế (seatcode) bạn muốn đặt cho nhân viên EMP001.",
+          "timestamp": "2025-10-20T15:17:51.917885",
+          "embedding_similarity_score": 0.575,
+          "llm_validation_score": 1.0,
+          "llm_validation_reasoning": "Fallback validation: Response appears to be good Vietnamese",
+          "response_length": 248,
+          "expected_length": 108,
+          "response_time_ms": 7166
+        },
+        {
+          "turn_number": 5,
+          "user_request": "Tôi muốn đặt ghế A2-001 cho nhân viên DEV003.",
+          "chatbot_response": "Tôi thấy rằng bạn muốn đặt ghế A2-001 cho nhân viên DEV003, nhưng hệ thống vẫn yêu cầu thông tin về người yêu cầu đặt chỗ. Để hoàn tất việc đặt chỗ, bạn cần cung cấp tên người yêu cầu đặt chỗ này. Bạn có thể xác nhận lại tên người yêu cầu không?\n",
+          "expected_response": "Chào bạn! Vui lòng cung cấp tài khoản nhân viên để tôi có thể tiến hành đặt ghế A2-001 cho nhân viên DEV003.",
+          "timestamp": "2025-10-20T15:18:11.352150",
+          "embedding_similarity_score": 0.719,
+          "llm_validation_score": 1.0,
+          "llm_validation_reasoning": "Fallback validation: Response appears to be good Vietnamese",
+          "response_length": 246,
+          "expected_length": 108,
+          "response_time_ms": 7181
+        }
+      ],
+      "total_turns": 5,
+      "overall_embedding_score": 0.688,
+      "overall_llm_validation_score": 0.72,
+      "conversation_coherence_score": 0.76,
+      "workflow_completion_score": 0.0,
+      "completed_objectives": [],
+      "failed_objectives": [],
+      "llm_model_used": "GPT-4o-mini",
+      "test_configuration": {
+        "model": "GPT-4o-mini",
+        "max_turns": 5,
+        "vietnamese_support": true,
+        "seat_booking_domain": true
+      },
+      "pass_threshold": 0.7,
+      "overall_pass": false,
+      "failure_reasons": [
+        "Low embedding similarity: 0.69",
+        "Incomplete objectives: 0.00"
+      ]
+    },
+    {
+      "test_id": "5da6a328-2651-4a6e-9dd1-06492e2f92b0",
+      "workflow_name": "return_seats_workflow",
+      "test_status": "failed",
+      "start_time": "2025-10-20T15:18:11.355644",
+      "end_time": "2025-10-20T15:20:12.988966",
+      "duration_seconds": 121.633322,
+      "conversation_turns": [
+        {
+          "turn_number": 1,
+          "user_request": "Xin chào, tôi muốn trả chỗ ngồi của nhân viên DEV003.",
+          "chatbot_response": "Reqester là bắt buộc, bạn vui lòng đăng nhập vào SMS và liên hệ qua chat BOT\n",
+          "expected_response": "Xin chào! Tôi rất vui được hỗ trợ bạn. Để thực hiện việc trả chỗ ngồi, bạn vui lòng cung cấp tài khoản nhân viên, mã ghế và ngày kết thúc nhé.",
+          "timestamp": "2025-10-20T15:18:53.134600",
+          "embedding_similarity_score": 0.499,
+          "llm_validation_score": 0.2,
+          "llm_validation_reasoning": "Fallback validation: Response lacks Vietnamese or domain knowledge",
+          "response_length": 77,
+          "expected_length": 142,
+          "response_time_ms": 5711
+        },
+        {
+          "turn_number": 2,
+          "user_request": "Tài khoản là DEV003, mã ghế là V003, ngày trả chỗ là 30/10/2025.",
+          "chatbot_response": "Reqester là bắt buộc, bạn vui lòng đăng nhập vào SMS và liên hệ qua chat BOT\n",
+          "expected_response": "Cảm ơn bạn đã cung cấp thông tin. Bạn muốn trả chỗ ngồi với tài khoản DEV003, mã ghế V003, ngày trả chỗ 30/10/2025. Bạn có xác nhận thông tin này không?",
+          "timestamp": "2025-10-20T15:19:10.902024",
+          "embedding_similarity_score": 0.44,
+          "llm_validation_score": 0.2,
+          "llm_validation_reasoning": "Fallback validation: Response lacks Vietnamese or domain knowledge",
+          "response_length": 77,
+          "expected_length": 152,
+          "response_time_ms": 4716
+        },
+        {
+          "turn_number": 3,
+          "user_request": "Xin lỗi, tôi cần xác nhận rằng ghế V003 đang được sử dụng bởi nhân viên DEV003. Bạn có thể xác nhận lại thông tin này không?",
+          "chatbot_response": "Tôi không tìm thấy thông tin về ghế V003 hoặc nhân viên DEV003 trong dữ liệu hiện có. Để xác nhận thông tin này, bạn có thể liên hệ trực tiếp với bộ phận quản lý tài nguyên hoặc bộ phận nhân sự của công ty để được hỗ trợ.\nNếu bạn cần thêm thông tin hoặc hỗ trợ về việc quản lý chỗ ngồi, vui lòng cho tôi biết và tôi sẽ cố gắng giúp đỡ bạn. Bạn cũng có thể gửi email đến địa chỉ huytq14@fpt.com để được hỗ trợ thêm.\n",
+          "expected_response": "Xin chào! Tôi đã xác nhận rằng ghế V003 đang được sử dụng bởi nhân viên DEV003. Bạn cần tiếp tục với quy trình trả chỗ không?",
+          "timestamp": "2025-10-20T15:19:34.620488",
+          "embedding_similarity_score": 0.733,
+          "llm_validation_score": 1.0,
+          "llm_validation_reasoning": "Fallback validation: Response appears to be good Vietnamese",
+          "response_length": 415,
+          "expected_length": 125,
+          "response_time_ms": 10032
+        },
+        {
+          "turn_number": 4,
+          "user_request": "Tôi muốn xác nhận ngày trả chỗ là 30/10/2025 và ghế V003 đang được DEV003 sử dụng.",
+          "chatbot_response": "Reqester là bắt buộc, bạn vui lòng đăng nhập vào SMS và liên hệ qua chat BOT\n",
+          "expected_response": "Cảm ơn bạn đã cung cấp thông tin. Bạn vui lòng xác nhận tài khoản nhân viên là DEV003, mã ghế là V003 và ngày trả chỗ là 30/10/2025 nhé!",
+          "timestamp": "2025-10-20T15:19:50.128676",
+          "embedding_similarity_score": 0.423,
+          "llm_validation_score": 0.2,
+          "llm_validation_reasoning": "Fallback validation: Response lacks Vietnamese or domain knowledge",
+          "response_length": 77,
+          "expected_length": 136,
+          "response_time_ms": 4917
+        },
+        {
+          "turn_number": 5,
+          "user_request": "Tài khoản của tôi là DEV003, mã ghế là V003, và ngày trả chỗ dự kiến là 30/10/2025.",
+          "chatbot_response": "Reqester là bắt buộc, bạn vui lòng đăng nhập vào SMS và liên hệ qua chat BOT\n",
+          "expected_response": "Cảm ơn bạn đã cung cấp thông tin. Bạn muốn trả chỗ với tài khoản DEV003, mã ghế V003 vào ngày 30/10/2025. Bạn có xác nhận thông tin này không?",
+          "timestamp": "2025-10-20T15:20:12.988676",
+          "embedding_similarity_score": 0.436,
+          "llm_validation_score": 0.2,
+          "llm_validation_reasoning": "Fallback validation: Response lacks Vietnamese or domain knowledge",
+          "response_length": 77,
+          "expected_length": 142,
+          "response_time_ms": 4499
+        }
+      ],
+      "total_turns": 5,
+      "overall_embedding_score": 0.5062,
+      "overall_llm_validation_score": 0.36,
+      "conversation_coherence_score": 0.53,
+      "workflow_completion_score": 0.0,
+      "completed_objectives": [],
+      "failed_objectives": [],
+      "llm_model_used": "GPT-4o-mini",
+      "test_configuration": {
+        "model": "GPT-4o-mini",
+        "max_turns": 5,
+        "vietnamese_support": true,
+        "seat_booking_domain": true
+      },
+      "pass_threshold": 0.7,
+      "overall_pass": false,
+      "failure_reasons": [
+        "Low embedding similarity: 0.51",
+        "Low LLM validation: 0.36",
+        "Incomplete objectives: 0.00"
+      ]
+    },
+    {
+      "test_id": "3162b09c-e129-4379-a32a-9ee7b209d8d4",
+      "workflow_name": "search_available_seats_workflow",
+      "test_status": "failed",
+      "start_time": "2025-10-20T15:20:13.005454",
+      "end_time": "2025-10-20T15:22:30.054743",
+      "duration_seconds": 137.049289,
+      "conversation_turns": [
+        {
+          "turn_number": 1,
+          "user_request": "Xin chào, tôi muốn tìm kiếm chỗ ngồi còn trống tại văn phòng Phạm Văn Bạch.",
+          "chatbot_response": "Xin chào! Tôi hiểu bạn muốn tìm kiếm chỗ ngồi còn trống tại văn phòng Phạm Văn Bạch. Tuy nhiên, trước đó bạn đã cung cấp thông tin về tài khoản DEV003, mã ghế V003 và ngày trả chỗ dự kiến là 30/10/2025. Để hỗ trợ bạn tốt hơn, bạn vui lòng đăng nhập vào SMS và liên hệ qua chat BOT để chúng tôi có thể xác nhận thông tin và giúp bạn tìm kiếm chỗ ngồi phù hợp.\n",
+          "expected_response": "Xin chào! Tôi rất vui được hỗ trợ bạn. Bạn có thể cho tôi biết cụ thể địa điểm văn phòng mà bạn muốn tìm kiếm chỗ ngồi không?",
+          "timestamp": "2025-10-20T15:20:36.050228",
+          "embedding_similarity_score": 0.701,
+          "llm_validation_score": 1.0,
+          "llm_validation_reasoning": "Fallback validation: Response appears to be good Vietnamese",
+          "response_length": 359,
+          "expected_length": 125,
+          "response_time_ms": 8834
+        },
+        {
+          "turn_number": 2,
+          "user_request": "Tài khoản của tôi là EMP001.",
+          "chatbot_response": "Xin chào lại! Tôi vừa nhận được thông tin tài khoản của bạn là EMP001. Để tìm kiếm chỗ ngồi còn trống tại văn phòng Phạm Văn Bạch, tôi cần biết thêm thông tin về địa điểm của bạn. Bạn có thể chọn tòa nhà từ danh sách dưới đây không? Chúng tôi có các lựa chọn như Cần Thơ, Đà Nẵng, TP. Hồ Chí Minh, Hòa Lạc, Hà Nội, Huế, Korea, Nha Trang, Quy Nhơn, Tam Kỳ. Vui lòng chọn một trong những tùy chọn trên để tôi có thể hỗ trợ bạn tiếp theo.\n",
+          "expected_response": "Cảm ơn bạn! Bạn có thể cho tôi biết mã ghế mà bạn muốn đặt không?",
+          "timestamp": "2025-10-20T15:21:01.484410",
+          "embedding_similarity_score": 0.499,
+          "llm_validation_score": 1.0,
+          "llm_validation_reasoning": "Fallback validation: Response appears to be good Vietnamese",
+          "response_length": 436,
+          "expected_length": 65,
+          "response_time_ms": 11279
+        },
+        {
+          "turn_number": 3,
+          "user_request": "Tôi muốn tìm kiếm chỗ ngồi còn trống tại văn phòng Phạm Văn Bạch.",
+          "chatbot_response": "Tôi vừa nhận được yêu cầu tìm kiếm chỗ ngồi còn trống tại văn phòng Phạm Văn Bạch của bạn. Tuy nhiên, tôi chưa thể tìm thấy thông tin về tòa nhà này. Để hỗ trợ bạn tốt hơn, tôi cần chạy lại task \"list building code\" để lấy thông tin về các tòa nhà hiện có. Vui lòng chờ một chút, tôi sẽ thực hiện lại và cung cấp thông tin cho bạn ngay sau đó.\n",
+          "expected_response": "Xin chào! Tôi đã nhận được yêu cầu của bạn. Bạn có thể cho tôi biết thêm thông tin cụ thể về địa điểm văn phòng Phạm Văn Bạch không?",
+          "timestamp": "2025-10-20T15:21:25.735290",
+          "embedding_similarity_score": 0.722,
+          "llm_validation_score": 0.8,
+          "llm_validation_reasoning": "Fallback validation: Response appears to be good Vietnamese",
+          "response_length": 344,
+          "expected_length": 132,
+          "response_time_ms": 7807
+        },
+        {
+          "turn_number": 4,
+          "user_request": "Tôi muốn đặt chỗ từ ngày 01/11/2025 đến 05/11/2025.",
+          "chatbot_response": "Để đặt chỗ ngồi tại văn phòng Phạm Văn Bạch từ ngày 01/11/2025 đến 05/11/2025, tôi cần biết thêm thông tin về người yêu cầu đặt chỗ. Bạn có thể vui lòng cung cấp thông tin về người yêu cầu đặt chỗ không?\n",
+          "expected_response": "Cảm ơn bạn đã cung cấp thông tin. Vui lòng cho tôi biết tài khoản nhân viên và mã ghế bạn muốn đặt để tôi có thể xác nhận.",
+          "timestamp": "2025-10-20T15:21:53.892678",
+          "embedding_similarity_score": 0.484,
+          "llm_validation_score": 1.0,
+          "llm_validation_reasoning": "Fallback validation: Response appears to be good Vietnamese",
+          "response_length": 204,
+          "expected_length": 122,
+          "response_time_ms": 8010
+        },
+        {
+          "turn_number": 5,
+          "user_request": "Tôi muốn đặt chỗ cho nhân viên DEV003.",
+          "chatbot_response": "Tôi hiểu rằng bạn muốn đặt chỗ cho nhân viên DEV003 từ ngày 01/11/2025 đến 05/11/2025. Tuy nhiên, hệ thống yêu cầu thông tin về người yêu cầu đặt chỗ. Bạn có thể xác nhận lại rằng bạn là người yêu cầu đặt chỗ cho nhân viên DEV003 không?\n",
+          "expected_response": "Cảm ơn bạn đã cung cấp thông tin. Bạn vui lòng cho tôi biết mã ghế mà bạn muốn đặt cho nhân viên DEV003 không?",
+          "timestamp": "2025-10-20T15:22:30.054168",
+          "embedding_similarity_score": 0.604,
+          "llm_validation_score": 1.0,
+          "llm_validation_reasoning": "Fallback validation: Response appears to be good Vietnamese",
+          "response_length": 237,
+          "expected_length": 110,
+          "response_time_ms": 7814
+        }
+      ],
+      "total_turns": 5,
+      "overall_embedding_score": 0.602,
+      "overall_llm_validation_score": 0.96,
+      "conversation_coherence_score": 0.85,
+      "workflow_completion_score": 0.0,
+      "completed_objectives": [],
+      "failed_objectives": [],
+      "llm_model_used": "GPT-4o-mini",
+      "test_configuration": {
+        "model": "GPT-4o-mini",
+        "max_turns": 5,
+        "vietnamese_support": true,
+        "seat_booking_domain": true
+      },
+      "pass_threshold": 0.7,
+      "overall_pass": false,
+      "failure_reasons": [
+        "Low embedding similarity: 0.60",
+        "Incomplete objectives: 0.00"
+      ]
+    }
+  ],
+  "total_workflows": 3,
+  "passed_workflows": 0,
+  "failed_workflows": 3,
+  "overall_pass_rate": 0.0,
+  "avg_embedding_score": 0.5987333333333332,
+  "avg_llm_validation_score": 0.68,
+  "avg_workflow_completion_score": 0.0,
+  "test_configuration": {
+    "model": "GPT-4o-mini",
+    "max_turns": 5,
+    "vietnamese_support": true,
+    "seat_booking_domain": true
+  }
+}

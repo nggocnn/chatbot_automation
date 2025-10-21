@@ -1,0 +1,17 @@
+# Core LLM Framework Dependencies
+openai>=1.0.0
+pydantic>=2.0.0
+
+# Browser automation and UI interaction
+playwright>=1.40.0
+pytest-playwright>=0.4.0
+
+# Embedding and similarity (fallback if OpenAI embeddings unavailable)
+sentence-transformers>=2.2.0
+scikit-learn>=1.3.0
+numpy>=1.24.0
+
+# Utilities
+python-dotenv>=1.0.0
+pytest>=7.0.0
+requests>=2.31.0

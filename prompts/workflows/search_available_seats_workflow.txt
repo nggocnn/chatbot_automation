@@ -1,0 +1,76 @@
+QUY TRÌNH: TÌM KIẾM CHỖ NGỒI CÒN TRỐNG
+
+MÔ TẢ CHUNG: 
+Hỗ trợ nhân viên tìm kiếm thông tin về các chỗ ngồi còn trống tại các địa điểm văn phòng FPT Software
+
+ĐIỀU KIỆN TIÊN QUYẾT:
+- User phải là nhân viên FPT Software mới có quyền tìm kiếm thông tin chỗ còn trống
+- Hệ thống đặt chỗ phải hoạt động bình thường
+
+CÁC GIAI ĐOẠN CHÍNH:
+
+GIAI ĐOẠN 1: THU THẬP THÔNG TIN
+Mô tả: Thu thập thông tin về địa điểm mà user muốn tìm kiếm chỗ ngồi còn trống
+
+Hành động của người dùng:
+- Chào hỏi và đưa ra yêu cầu tìm kiếm chỗ ngồi còn trống
+- Cung cấp thông tin địa điểm văn phòng cần tìm kiếm
+
+Phản hồi mong đợi của chatbot:
+- Chào đón nhân viên một cách thân thiện
+- Hỏi về địa điểm văn phòng cụ thể mà nhân viên muốn tìm kiếm
+- Xác nhận thông tin địa điểm đã nhận được
+
+Tiêu chí hoàn thành:
+- ChatBot thu thập được thông tin địa điểm cần tìm kiếm
+
+GIAI ĐOẠN 2: TRẢ VỀ KẾT QUẢ TÌM KIẾM
+Mô tả: Thực hiện tìm kiếm và cung cấp danh sách chỗ ngồi còn trống
+
+Hành động của người dùng:
+- Chờ kết quả tìm kiếm từ chatbot
+- Xem thông tin danh sách chỗ trống được cung cấp
+
+Phản hồi mong đợi của chatbot:
+- Thực hiện tìm kiếm chỗ trống trong hệ thống
+- Trả về danh sách chi tiết các chỗ ngồi còn trống tại địa điểm đã yêu cầu
+- Cung cấp thông tin bổ sung như vị trí, tầng, khu vực nếu có
+
+Tiêu chí hoàn thành:
+- Trả về danh sách chỗ ngồi còn trống chính xác theo địa điểm
+
+GIAI ĐOẠN 3: HOÀN THÀNH
+Mô tả: Kết thúc quy trình tìm kiếm và hỏi có cần hỗ trợ thêm
+- Hỏi user có muốn đặt chỗ từ danh sách vừa tìm được không
+- Cung cấp hướng dẫn về các bước tiếp theo nếu cần
+
+TÌNH HUỐNG NGOẠI LỆ:
+
+1. Không có chỗ trống:
+   - Phản hồi: "Chúng tôi không tìm thấy chỗ ngồi còn trống tại địa điểm này. Bạn có muốn tìm kiếm ở địa điểm khác không?"
+   - Hành động tiếp theo: Đề xuất tìm kiếm tại địa điểm khác hoặc hỏi có muốn tiếp tục không
+
+2. Lỗi hệ thống:
+   - Phản hồi: "Xin lỗi, hệ thống tạm thời không thể xử lý yêu cầu tìm kiếm của bạn. Vui lòng liên hệ huytq14@fpt.com hoặc thử lại sau."
+
+3. Thông tin địa điểm không rõ ràng:
+   - Phản hồi: "Bạn có thể cung cấp thêm thông tin cụ thể về địa điểm văn phòng không? Ví dụ: Phạm Văn Bạch, Đà Nẵng, v.v."
+
+CÂU LỆNH TEST MẪU:
+- "Xin chào, tôi muốn tìm kiếm chỗ ngồi còn trống tại Phạm Văn Bạch"
+- "Cho tôi danh sách chỗ ngồi còn trống để tôi đặt chỗ cho member của dự án"
+- "Bạn có thể tìm kiếm chỗ ngồi còn trống cho tôi không?"
+- "Chỗ ngồi nào tôi có thể đặt được nhỉ?"
+
+PHẢN HỒI TIẾNG VIỆT MONG ĐỢI:
+- Chào hỏi: "Xin chào! Tôi có thể giúp bạn tìm kiếm chỗ ngồi còn trống. Bạn muốn tìm kiếm tại địa điểm nào?"
+- Yêu cầu thông tin: "Bạn có thể cho tôi biết cụ thể địa điểm văn phòng mà bạn muốn tìm kiếm chỗ ngồi không?"
+- Kết quả có chỗ: "Đây là danh sách các chỗ ngồi còn trống tại [địa điểm]"
+- Không có kết quả: "Rất tiếc, hiện tại không có chỗ ngồi trống tại địa điểm này"
+
+TIÊU CHÍ THÀNH CÔNG:
+- Thu thập được thông tin địa điểm cần tìm kiếm
+- Trả về danh sách chỗ trống (nếu có) hoặc thông báo không có chỗ
+- Xử lý được các tình huống ngoại lệ
+- Giao tiếp hoàn toàn bằng tiếng Việt
+- Cung cấp hỗ trợ tiếp theo nếu cần

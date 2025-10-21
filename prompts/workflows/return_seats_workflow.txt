@@ -1,0 +1,64 @@
+QUY TRÌNH: TRẢ CHỖ NGỒI/HẸN TRẢ CHỖ NGỒI
+
+MÔ TẢ CHUNG: 
+Hỗ trợ nhân viên thực hiện quy trình trả chỗ ngồi hoặc lập lịch trả chỗ ngồi dựa trên thông tin end date
+
+ĐIỀU KIỆN TIÊN QUYẾT:
+- User phải là admin hoặc PM mới có quyền trả chỗ
+- Chỗ ngồi phải đang được sử dụng (có người đặt)
+- Tài khoản nhân viên phải hợp lệ trong hệ thống
+
+CÁC GIAI ĐOẠN CHÍNH:
+
+GIAI ĐOẠN 1: THU THẬP THÔNG TIN
+Mô tả: Thu thập đầy đủ thông tin cần thiết để thực hiện việc trả chỗ ngồi
+
+Hành động của người dùng:
+- Chào hỏi và đưa ra yêu cầu muốn trả chỗ ngồi
+- Cung cấp thông tin: account name, seatcode, end date
+
+Phản hồi mong đợi của chatbot:
+- Chào đón nhân viên và yêu cầu cung cấp đầy đủ 3 thông tin cần thiết
+- Xác thực thông tin user cung cấp và kiểm tra tính đầy đủ, chính xác
+- Hỏi lại các thông tin còn thiếu nếu chưa đầy đủ
+
+Tiêu chí hoàn thành:
+- ChatBot thu thập được đầy đủ: account name, seatcode, end date
+
+GIAI ĐOẠN 2: XỬ LÝ TRẢ CHỖ
+Mô tả: Thực hiện việc trả chỗ trên hệ thống và trả về kết quả
+
+Hành động của người dùng:
+- Xác nhận thông tin mà chatbot tổng hợp lại
+- Đồng ý thực hiện trả chỗ
+
+Phản hồi mong đợi của chatbot:
+- Tổng hợp và xác nhận lại thông tin trả chỗ với user
+- Thực hiện trả chỗ trên hệ thống
+- Thông báo trạng thái kết quả (thành công/thất bại)
+
+Tiêu chí hoàn thành:
+- Trả về trạng thái trả chỗ thành công hoặc thông báo lỗi cụ thể
+
+GIAI ĐOẠN 3: HOÀN THÀNH
+Mô tả: Kết thúc quy trình và cung cấp xác nhận cuối cùng
+- Cung cấp mã xác nhận trả chỗ (nếu thành công)
+- Hướng dẫn các bước tiếp theo nếu cần
+
+TÌNH HUỐNG NGOẠI LỆ:
+
+1. Thông tin không hợp lệ:
+   - Phản hồi: "Thông tin account bạn cung cấp không tồn tại trong hệ thống / Seatcode bạn chọn không đang được sử dụng. Vui lòng cung cấp đúng thông tin để thực hiện việc trả chỗ."
+   - Hành động tiếp theo: Yêu cầu user cung cấp thông tin chính xác hoặc hỏi có muốn tiếp tục không
+
+2. Lỗi hệ thống:
+   - Phản hồi: "Xin lỗi, hệ thống tạm thời không thể xử lý yêu cầu của bạn. Vui lòng liên hệ huytq14@fpt.com hoặc thử lại sau."
+
+3. Thông tin không đầy đủ:
+   - Phản hồi: "Để thực hiện trả chỗ ngồi, bạn cần cung cấp đầy đủ: account, seatcode, end date. Vui lòng cung cấp thông tin còn thiếu để hoàn thành việc trả chỗ ngồi."
+
+CÂU LỆNH TEST MẪU:
+- "Hướng dẫn mình cách để trả chỗ đang ngồi"
+- "Mình muốn lên lịch trả chỗ ngồi thì cần như thế nào?"
+- "Làm sao để trả chỗ ngồi cho nhân viên?"
+- "Mình muốn trả chỗ ngồi của member thì làm như thế nào?"

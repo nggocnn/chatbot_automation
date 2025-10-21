@@ -1,0 +1,309 @@
+{
+  "suite_id": "fe3e22aa-862a-4f4f-ae72-9e7f54cd6cd6",
+  "suite_name": "Vietnamese Seat Booking Tests",
+  "start_time": "2025-10-20T15:42:30.980146",
+  "end_time": "2025-10-20T15:56:38.240657",
+  "workflow_results": [
+    {
+      "test_id": "be7235a5-40b6-4014-a4fa-9940370239aa",
+      "workflow_name": "booking_workflow",
+      "test_status": "failed",
+      "start_time": "2025-10-20T15:42:30.980146",
+      "end_time": "2025-10-20T15:46:46.472610",
+      "duration_seconds": 255.492464,
+      "conversation_turns": [
+        {
+          "turn_number": 1,
+          "user_request": "Xin chào, tôi cần đặt chỗ cho nhân viên EMP001.",
+          "chatbot_response": "Để đặt chỗ cho nhân viên EMP001, bạn cần cung cấp thông tin về người yêu cầu đặt chỗ. Vui lòng cho tôi biết người yêu cầu là ai?\n",
+          "expected_response": "Chào bạn! Tôi đã hiểu rằng bạn cần đặt chỗ cho nhân viên EMP001. Vui lòng cung cấp mã ghế (seatcode) mà bạn muốn đặt.",
+          "timestamp": "2025-10-20T15:43:20.841309",
+          "embedding_similarity_score": 0.718,
+          "llm_validation_score": 0.6,
+          "llm_validation_reasoning": "The chatbot response acknowledges the user's intent to book a seat for the employee EMP001, but it fails to greet the user in a welcoming manner and does not confirm understanding of the request. While the chatbot asks for additional information, it does not directly request the seatcode as expected. The tone is somewhat professional but lacks the friendly touch that is expected in the interaction. The response does not fully meet the ideal expectations but shows an effort to gather necessary information.\n\nExpected vs Actual: Response partially meets expectations.",
+          "response_length": 129,
+          "expected_length": 117,
+          "response_time_ms": 9022
+        },
+        {
+          "turn_number": 2,
+          "user_request": "Tôi muốn đặt ghế A2-001 cho nhân viên EMP001.",
+          "chatbot_response": "Để đặt ghế A2-001 cho nhân viên EMP001, bạn cần cung cấp thông tin về người yêu cầu đặt chỗ. Vui lòng cho tôi biết bạn là ai?\n",
+          "expected_response": "Chào bạn! Bạn đã chọn ghế A2-001 cho nhân viên EMP001. Vui lòng cung cấp thời gian đặt chỗ (từ ngày - đến ngày) để tiếp tục.",
+          "timestamp": "2025-10-20T15:44:07.162062",
+          "embedding_similarity_score": 0.807,
+          "llm_validation_score": 0.6,
+          "llm_validation_reasoning": "The actual response acknowledges the user's request to book a seat for EMP001, but it incorrectly focuses on the requester’s identity instead of confirming the seat code and asking for the booking dates. The expected response starts with a welcoming tone and confirms the seat selection before requesting additional information, which was not achieved in the actual response. However, the actual response does attempt to gather necessary information, which is a positive aspect.\n\nExpected vs Actual: Response partially meets expectations.",
+          "response_length": 126,
+          "expected_length": 124,
+          "response_time_ms": 5928
+        },
+        {
+          "turn_number": 3,
+          "user_request": "Từ ngày 25/10/2025 đến 30/10/2025.",
+          "chatbot_response": "Để đặt ghế A2-001 cho nhân viên EMP001 từ ngày 25/10/2025 đến 30/10/2025, bạn cần cung cấp thông tin về người yêu cầu đặt chỗ. Thông tin này là bắt buộc để hoàn tất quá trình đặt chỗ. Bạn có thể cho tôi biết bạn là ai không?\n",
+          "expected_response": "Cảm ơn bạn! Vui lòng cung cấp tài khoản nhân viên cần đặt chỗ (ví dụ: EMP001).",
+          "timestamp": "2025-10-20T15:45:00.533701",
+          "embedding_similarity_score": 0.641,
+          "llm_validation_score": 0.7,
+          "llm_validation_reasoning": "The actual response provided by the chatbot acknowledges the user's input regarding the booking dates and attempts to gather necessary information by asking for the requester’s identity. However, it does not directly ask for the account name of the employee that needs to be booked, which is the primary piece of information needed at this stage. The expected response is more direct in requesting the employee's account name, which is crucial for moving forward with the booking process. While the response is somewhat aligned with the expected tone and goal, it misses the specific request for the employee's account name, leading to a slight deviation from the ideal.\n\nExpected vs Actual: Response partially meets expectations.",
+          "response_length": 225,
+          "expected_length": 78,
+          "response_time_ms": 7173
+        },
+        {
+          "turn_number": 4,
+          "user_request": "Tài khoản của tôi là ADMIN001.",
+          "chatbot_response": "Tôi đã nhận được thông tin về tài khoản của bạn là ADMIN001. Tuy nhiên, hệ thống vẫn yêu cầu thông tin về người yêu cầu đặt chỗ. Bạn có thể cung cấp thêm thông tin về người yêu cầu đặt chỗ này không?\n",
+          "expected_response": "Cảm ơn bạn đã cung cấp tài khoản. Vui lòng cho biết mã ghế bạn muốn đặt và thời gian từ ngày nào đến ngày nào.",
+          "timestamp": "2025-10-20T15:45:56.886053",
+          "embedding_similarity_score": 0.53,
+          "llm_validation_score": 0.7,
+          "llm_validation_reasoning": "The actual response acknowledges the user's account information and prompts for further details about the booking request. However, it does not follow the expected flow of directly asking for the seat code and the booking dates, which may lead to confusion. The response is somewhat tangential by focusing on clarifying the requestor's information instead of progressing the booking process. The tone is professional and friendly, which aligns with the expected interaction style.\n\nExpected vs Actual: Response partially meets expectations.",
+          "response_length": 200,
+          "expected_length": 110,
+          "response_time_ms": 7163
+        },
+        {
+          "turn_number": 5,
+          "user_request": "Tài khoản của nhân viên cần đặt chỗ là EMP001.",
+          "chatbot_response": "Tôi đã nhận được thông tin về tài khoản nhân viên cần đặt chỗ là EMP001. Tuy nhiên, hệ thống vẫn yêu cầu thông tin về người yêu cầu đặt chỗ. Bạn có thể xác nhận lại người yêu cầu đặt chỗ này là ai không?\n",
+          "expected_response": "Cảm ơn bạn đã cung cấp tài khoản. Vui lòng cho tôi biết mã ghế bạn muốn đặt cho nhân viên EMP001.",
+          "timestamp": "2025-10-20T15:46:46.472090",
+          "embedding_similarity_score": 0.653,
+          "llm_validation_score": 0.6,
+          "llm_validation_reasoning": "The chatbot response acknowledges the user-provided account information (EMP001) and asks for clarification about the requester, which is a positive aspect of the interaction. However, it deviates from the expected response, which should have directly requested the seat code (seatcode) next. The response could potentially confuse the user as it introduces an unnecessary step of confirming the requester's identity instead of smoothly guiding them to the next required information. The tone remains professional and friendly, which is in line with the expected tone.\n\nExpected vs Actual: Response partially meets expectations.",
+          "response_length": 204,
+          "expected_length": 97,
+          "response_time_ms": 8514
+        }
+      ],
+      "total_turns": 5,
+      "overall_embedding_score": 0.6698000000000001,
+      "overall_llm_validation_score": 0.6399999999999999,
+      "conversation_coherence_score": 0.61,
+      "workflow_completion_score": 0.0,
+      "completed_objectives": [],
+      "failed_objectives": [],
+      "llm_model_used": "GPT-4o-mini",
+      "test_configuration": {
+        "model": "GPT-4o-mini",
+        "max_turns": 5,
+        "vietnamese_support": true,
+        "seat_booking_domain": true
+      },
+      "pass_threshold": 0.7,
+      "overall_pass": false,
+      "failure_reasons": [
+        "Low embedding similarity: 0.67",
+        "Low LLM validation: 0.64",
+        "Incomplete objectives: 0.00"
+      ]
+    },
+    {
+      "test_id": "749c7859-b2ea-4c29-b2c9-9e05e292d2c2",
+      "workflow_name": "return_seats_workflow",
+      "test_status": "failed",
+      "start_time": "2025-10-20T15:46:46.477661",
+      "end_time": "2025-10-20T15:50:56.295438",
+      "duration_seconds": 249.817777,
+      "conversation_turns": [
+        {
+          "turn_number": 1,
+          "user_request": "Xin chào, tôi muốn trả chỗ ngồi cho nhân viên DEV003.",
+          "chatbot_response": "Reqester là bắt buộc, bạn vui lòng đăng nhập vào SMS và liên hệ qua chat BOT\n",
+          "expected_response": "Xin chào! Để trả chỗ ngồi cho nhân viên DEV003, bạn vui lòng cung cấp đủ thông tin: tài khoản nhân viên, mã ghế và ngày trả chỗ.",
+          "timestamp": "2025-10-20T15:47:35.742299",
+          "embedding_similarity_score": 0.443,
+          "llm_validation_score": 0.3,
+          "llm_validation_reasoning": "The actual chatbot response fails to align with the expected response in several key areas. Firstly, it does not greet the user in a friendly and welcoming manner as expected. Instead, it mentions a requirement to log in without providing clear guidance on what information is needed to proceed with the seat return process. The expected response outlines the necessity of providing the account name, seat code, and end date, which is completely missing from the actual response. Additionally, the tone of the response is not as professional or friendly as required by the chatbot's description.\n\nExpected vs Actual: Response significantly differs from expectations.",
+          "response_length": 77,
+          "expected_length": 128,
+          "response_time_ms": 7277
+        },
+        {
+          "turn_number": 2,
+          "user_request": "Để hoàn thành việc trả chỗ ngồi cho nhân viên DEV003, tôi cần cung cấp thông tin về mã ghế và ngày kết thúc. Mã ghế là V003 và ngày kết thúc là ngày 30/10/2025.",
+          "chatbot_response": "Reqester là bắt buộc, bạn vui lòng đăng nhập vào SMS và liên hệ qua chat BOT\n",
+          "expected_response": "Cảm ơn bạn đã cung cấp thông tin. Vui lòng cho tôi biết tài khoản nhân viên để tôi có thể xác thực và hoàn tất việc trả chỗ nhé.",
+          "timestamp": "2025-10-20T15:48:23.332869",
+          "embedding_similarity_score": 0.47,
+          "llm_validation_score": 0.2,
+          "llm_validation_reasoning": "The chatbot response does not address the user's request appropriately. Instead of acknowledging the provided information and asking for the missing account name, it incorrectly states that 'Reqester là bắt buộc,' which is irrelevant to the user's input. The expected response clearly states the need for the account information while thanking the user, which builds a positive interaction. The actual response fails to meet the tone and content expectations, leading to a poor user experience.\n\nExpected vs Actual: Response significantly differs from expectations.",
+          "response_length": 77,
+          "expected_length": 128,
+          "response_time_ms": 6033
+        },
+        {
+          "turn_number": 3,
+          "user_request": "Tôi cần xác nhận thông tin để trả chỗ ngồi cho nhân viên DEV003. Tài khoản là DEV003, mã ghế là V003, ngày kết thúc là 30/10/2025. Xin vui lòng xác nhận lại.",
+          "chatbot_response": "Reqester là bắt buộc, bạn vui lòng đăng nhập vào SMS và liên hệ qua chat BOT\n",
+          "expected_response": "Cảm ơn bạn đã cung cấp thông tin. Xác nhận lại: Tài khoản: DEV003, Mã ghế: V003, Ngày kết thúc: 30/10/2025. Bạn có muốn tiếp tục thực hiện trả chỗ không?",
+          "timestamp": "2025-10-20T15:49:15.429221",
+          "embedding_similarity_score": 0.457,
+          "llm_validation_score": 0.2,
+          "llm_validation_reasoning": "The actual response from the chatbot does not meet the expected response criteria. The expected response acknowledges the user's provided information and summarizes it for confirmation, which is essential for clarity and user engagement. However, the actual response fails to confirm any information and instead introduces an unrelated request for the user to log in to a different system. This misalignment can confuse the user and does not address their needs effectively. The tone is also less professional and friendly compared to the expected tone.\n\nExpected vs Actual: Response significantly differs from expectations.",
+          "response_length": 77,
+          "expected_length": 153,
+          "response_time_ms": 6599
+        },
+        {
+          "turn_number": 4,
+          "user_request": "Xin lỗi, tôi muốn trả chỗ ngồi cho nhân viên DEV003. Tài khoản là DEV003, mã ghế là V003, ngày kết thúc là 30/10/2025. Xin hãy xác nhận lại thông tin này.",
+          "chatbot_response": "Reqester là bắt buộc, bạn vui lòng đăng nhập vào SMS và liên hệ qua chat BOT\n",
+          "expected_response": "Cảm ơn bạn đã cung cấp thông tin. Tài khoản: DEV003, mã ghế: V003, ngày kết thúc: 30/10/2025. Bạn có muốn xác nhận để thực hiện trả chỗ không?",
+          "timestamp": "2025-10-20T15:50:05.760699",
+          "embedding_similarity_score": 0.451,
+          "llm_validation_score": 0.2,
+          "llm_validation_reasoning": "The actual chatbot response does not acknowledge the user's request to return a seat, nor does it confirm the provided details. Instead, it provides an unrelated instruction about logging into a different system, which is not aligned with the expected response. The expected response involves thanking the user for the information, summarizing it, and asking for confirmation to proceed, which the actual response completely misses.\n\nExpected vs Actual: Response significantly differs from expectations.",
+          "response_length": 77,
+          "expected_length": 142,
+          "response_time_ms": 7065
+        },
+        {
+          "turn_number": 5,
+          "user_request": "Tôi muốn trả chỗ ngồi cho nhân viên DEV003. Tài khoản là DEV003, mã ghế là V003, ngày kết thúc là 30/10/2025. Xin vui lòng xác nhận thông tin này một lần nữa.",
+          "chatbot_response": "Reqester là bắt buộc, bạn vui lòng đăng nhập vào SMS và liên hệ qua chat BOT\n",
+          "expected_response": "Cảm ơn bạn! Thông tin bạn cung cấp là: Tài khoản: DEV003, Mã ghế: V003, Ngày kết thúc: 30/10/2025. Tôi sẽ tiến hành trả chỗ ngay bây giờ.",
+          "timestamp": "2025-10-20T15:50:56.295124",
+          "embedding_similarity_score": 0.419,
+          "llm_validation_score": 0.2,
+          "llm_validation_reasoning": "The actual response does not meet the expectations set out for the chatbot's performance in this scenario. The expected response should acknowledge the user's request, confirm the provided details, and indicate that the process to return the seat will proceed. However, the actual response is unclear and does not address the user's request adequately. It also fails to confirm any of the details provided by the user, which is crucial for user experience and trust in the process. Additionally, the phrase 'Reqester là bắt buộc' seems out of context and does not relate to the user's inquiry about returning a seat.\n\nExpected vs Actual: Response significantly differs from expectations.",
+          "response_length": 77,
+          "expected_length": 137,
+          "response_time_ms": 6838
+        }
+      ],
+      "total_turns": 5,
+      "overall_embedding_score": 0.44800000000000006,
+      "overall_llm_validation_score": 0.22000000000000003,
+      "conversation_coherence_score": 0.44999999999999996,
+      "workflow_completion_score": 0.0,
+      "completed_objectives": [],
+      "failed_objectives": [],
+      "llm_model_used": "GPT-4o-mini",
+      "test_configuration": {
+        "model": "GPT-4o-mini",
+        "max_turns": 5,
+        "vietnamese_support": true,
+        "seat_booking_domain": true
+      },
+      "pass_threshold": 0.7,
+      "overall_pass": false,
+      "failure_reasons": [
+        "Low embedding similarity: 0.45",
+        "Low LLM validation: 0.22",
+        "Incomplete objectives: 0.00"
+      ]
+    },
+    {
+      "test_id": "638657fd-7be9-40bf-b31f-fe599c9d2135",
+      "workflow_name": "search_available_seats_workflow",
+      "test_status": "failed",
+      "start_time": "2025-10-20T15:50:56.314792",
+      "end_time": "2025-10-20T15:56:38.240657",
+      "duration_seconds": 341.925865,
+      "conversation_turns": [
+        {
+          "turn_number": 1,
+          "user_request": "Xin chào, tôi muốn tìm kiếm chỗ ngồi còn trống tại Phạm Văn Bạch.",
+          "chatbot_response": "Để tìm kiếm chỗ ngồi còn trống tại Phạm Văn Bạch, bạn vui lòng đăng nhập vào hệ thống SMS và sử dụng chức năng tìm kiếm chỗ ngồi. Nếu cần hỗ trợ thêm, bạn có thể liên hệ với chúng tôi qua địa chỉ email huytq14@fpt.com.\n",
+          "expected_response": "Xin chào! Tôi rất vui được hỗ trợ bạn. Bạn có thể xác nhận lại địa điểm văn phòng bạn muốn tìm kiếm chỗ ngồi không?",
+          "timestamp": "2025-10-20T15:52:05.240417",
+          "embedding_similarity_score": 0.647,
+          "llm_validation_score": 0.6,
+          "llm_validation_reasoning": "The actual response does acknowledge the user's request to search for available seating at Phạm Văn Bạch, which is a positive aspect. However, it fails to greet the user in a friendly manner and does not ask for confirmation of the specific location, which is crucial for the follow-up in the process. The tone is somewhat formal and does not fully align with the expected friendly and welcoming style. Additionally, it directs the user to log into another system rather than engaging directly in the chatbot interaction, which detracts from the user experience. While contact information is provided, it does not follow the expected conversational flow.\n\nExpected vs Actual: Response partially meets expectations.",
+          "response_length": 219,
+          "expected_length": 115,
+          "response_time_ms": 9842
+        },
+        {
+          "turn_number": 2,
+          "user_request": "Tài khoản của tôi là EMP001.",
+          "chatbot_response": "Để tìm kiếm chỗ ngồi còn trống tại Phạm Văn Bạch, bạn cần chọn tòa nhà trước. Tôi thấy tài khoản của bạn là EMP001, nhưng chưa có thông tin về tòa nhà. Bạn vui lòng chọn một trong các tòa nhà sau: Cần Thơ, Đà Nẵng, TP. Hồ Chí Minh, Hòa Lạc, Hà Nội, Huế, Korea, Nha Trang, Quy Nhơn, Tam Kỳ.\n",
+          "expected_response": "Cảm ơn bạn! Bạn có thể cung cấp mã ghế mà bạn muốn tìm kiếm không?",
+          "timestamp": "2025-10-20T15:52:58.672967",
+          "embedding_similarity_score": 0.415,
+          "llm_validation_score": 0.6,
+          "llm_validation_reasoning": "The chatbot response partially meets expectations. While it acknowledges the user's account and prompts for building selection, it fails to ask for the specific seat code, which is a key element of the expected response. The chatbot does attempt to guide the user by providing a list of buildings, which is helpful, but this goes slightly off from the expected communication flow where it should have first thanked the user and requested the seat code. The tone is friendly and informative, aligning well with the expected tone, but the response lacks the necessary focus on the seat code request.\n\nExpected vs Actual: Response partially meets expectations.",
+          "response_length": 290,
+          "expected_length": 66,
+          "response_time_ms": 11751
+        },
+        {
+          "turn_number": 3,
+          "user_request": "Tôi muốn tìm kiếm chỗ ngồi còn trống tại Phạm Văn Bạch, khu A, tầng 2.",
+          "chatbot_response": "Để tìm kiếm chỗ ngồi còn trống tại Phạm Văn Bạch, khu A, tầng 2, tôi cần biết thông tin về tòa nhà của bạn. Tuy nhiên, kết quả vừa rồi cho thấy chưa có thông tin về working site. Bạn vui lòng chọn một trong các tòa nhà sau: Cần Thơ, Đà Nẵng, TP. Hồ Chí Minh, Hòa Lạc, Hà Nội, Huế, Korea, Nha Trang, Quy Nhơn, Tam Kỳ để tôi có thể hỗ trợ bạn tìm kiếm chỗ ngồi còn trống.\n",
+          "expected_response": "Xin chào! Cảm ơn bạn đã cung cấp thông tin. Tôi sẽ tìm kiếm chỗ ngồi còn trống tại Phạm Văn Bạch, khu A, tầng 2 ngay lập tức.",
+          "timestamp": "2025-10-20T15:53:55.191601",
+          "embedding_similarity_score": 0.761,
+          "llm_validation_score": 0.6,
+          "llm_validation_reasoning": "The chatbot response partially meets expectations. It acknowledges the user's request to find a seat at a specified location but introduces an unnecessary step by asking for building information, which was not mentioned in the expected response. The tone remains professional and polite, which is good. However, the expected response emphasized immediate action, while the actual response delays this by asking for more information. Additionally, the chatbot's suggestion of building options might be helpful but could have been presented after confirming the user's intent to proceed with the search. Overall, while some key elements are present, the response could be improved by aligning more closely with the expected immediate action.\n\nExpected vs Actual: Response partially meets expectations.",
+          "response_length": 370,
+          "expected_length": 125,
+          "response_time_ms": 13577
+        },
+        {
+          "turn_number": 4,
+          "user_request": "Từ ngày 25/10/2025.",
+          "chatbot_response": "Reqester là bắt buộc, bạn vui lòng đăng nhập vào SMS và liên hệ qua chat BOT\n",
+          "expected_response": "Cảm ơn bạn! Bạn có thể cho tôi biết mã ghế và tài khoản nhân viên để tôi hoàn tất quy trình đặt chỗ không?",
+          "timestamp": "2025-10-20T15:55:48.849509",
+          "embedding_similarity_score": 0.43,
+          "llm_validation_score": 0.2,
+          "llm_validation_reasoning": "The actual response provided by the chatbot does not address the user's request for specific booking information related to seat reservations. Instead of asking for necessary details like seat code and employee account, it suggests logging into another system (SMS) and contacting a different chatbot, which is out of context. This shows a lack of direct engagement with the user's query and does not align with the expected interaction that should confirm receipt of information and ask for further details to facilitate the booking process.\n\nExpected vs Actual: Response significantly differs from expectations.",
+          "response_length": 77,
+          "expected_length": 106,
+          "response_time_ms": 7938
+        },
+        {
+          "turn_number": 5,
+          "user_request": "Tôi muốn đặt ghế A2-001 từ ngày 25/10/2025 đến ngày 30/10/2025.",
+          "chatbot_response": "Reqester là bắt buộc, bạn vui lòng đăng nhập vào SMS và liên hệ qua chat BOT\n",
+          "expected_response": "Cảm ơn bạn! Bạn có thể cung cấp tài khoản nhân viên của mình để tôi xác nhận thông tin trước khi thực hiện đặt ghế A2-001 không?",
+          "timestamp": "2025-10-20T15:56:38.240269",
+          "embedding_similarity_score": 0.444,
+          "llm_validation_score": 0.3,
+          "llm_validation_reasoning": "The actual response does not align with the expected response. Instead of addressing the user's request to book a seat, the chatbot's reply seems to misunderstand the intention and redirects the user to a different platform (SMS) for assistance. This response fails to acknowledge the user's request to reserve a seat and lacks the friendly and helpful tone required in the interaction. The expected response correctly thanks the user and asks for necessary information (account details), which is crucial for confirming the booking.\n\nExpected vs Actual: Response significantly differs from expectations.",
+          "response_length": 77,
+          "expected_length": 128,
+          "response_time_ms": 7455
+        }
+      ],
+      "total_turns": 5,
+      "overall_embedding_score": 0.5394,
+      "overall_llm_validation_score": 0.45999999999999996,
+      "conversation_coherence_score": 0.44999999999999996,
+      "workflow_completion_score": 0.0,
+      "completed_objectives": [],
+      "failed_objectives": [],
+      "llm_model_used": "GPT-4o-mini",
+      "test_configuration": {
+        "model": "GPT-4o-mini",
+        "max_turns": 5,
+        "vietnamese_support": true,
+        "seat_booking_domain": true
+      },
+      "pass_threshold": 0.7,
+      "overall_pass": false,
+      "failure_reasons": [
+        "Low embedding similarity: 0.54",
+        "Low LLM validation: 0.46",
+        "Incomplete objectives: 0.00"
+      ]
+    }
+  ],
+  "total_workflows": 3,
+  "passed_workflows": 0,
+  "failed_workflows": 3,
+  "overall_pass_rate": 0.0,
+  "avg_embedding_score": 0.5524,
+  "avg_llm_validation_score": 0.43999999999999995,
+  "avg_workflow_completion_score": 0.0,
+  "test_configuration": {
+    "model": "GPT-4o-mini",
+    "max_turns": 5,
+    "vietnamese_support": true,
+    "seat_booking_domain": true
+  }
+}

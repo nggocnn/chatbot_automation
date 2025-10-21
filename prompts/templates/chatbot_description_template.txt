@@ -1,0 +1,62 @@
+TEMPLATE MÔ TẢ CHATBOT
+======================
+
+Hướng dẫn: Vui lòng điền thông tin chi tiết cho từng mục dưới đây để mô tả chính xác chatbot của bạn.
+
+THÔNG TIN CHUNG:
+- Tên chatbot: [Điền tên chatbot]
+- Mục đích chính: [Mô tả ngắn gọn mục đích sử dụng]
+- Đối tượng người dùng: [Ai sẽ sử dụng chatbot này]
+
+CHỨC NĂNG CHÍNH (CORE FUNCTIONALITY):
+Mô tả những gì chatbot có thể làm từ góc độ business/doanh nghiệp:
+- [Chức năng 1: Ví dụ - Xử lý yêu cầu đặt chỗ của nhân viên]
+- [Chức năng 2: Ví dụ - Quản lý tài khoản nhân viên và mã ghế]
+- [Chức năng 3: Ví dụ - Cung cấp thông tin ghế trống theo ngày giờ]
+- [Chức năng 4: Ví dụ - Xử lý xác nhận đặt chỗ và cung cấp mã tham chiếu]
+- [Chức năng 5: Ví dụ - Hỗ trợ chỉnh sửa và hủy đặt chỗ]
+
+NGÔN NGỮ HỖ TRỢ (SUPPORTED LANGUAGES):
+- Ngôn ngữ chính: [Ví dụ - Tiếng Việt]
+- Ngôn ngữ phụ: [Nếu có]
+- Lưu ý đặc biệt: [Ví dụ - Chatbot giao tiếp hoàn toàn bằng tiếng Việt]
+
+QUY TRÌNH CHÍNH (MAIN WORKFLOW):
+Mô tả từng bước của quy trình chính (ví dụ quy trình đặt chỗ):
+1. [Bước 1: Ví dụ - Thu thập tài khoản/ID nhân viên]
+2. [Bước 2: Ví dụ - Nhận thông tin mã ghế hoặc khu vực mong muốn]
+3. [Bước 3: Ví dụ - Xác định ngày đặt chỗ (từ ngày - đến ngày)]
+4. [Bước 4: Ví dụ - Kiểm tra và xác nhận tình trạng ghế trống]
+5. [Bước 5: Ví dụ - Cung cấp xác nhận đặt chỗ]
+
+KHẢ NĂNG KỸ THUẬT (TECHNICAL CAPABILITIES):
+Mô tả chi tiết các tính năng kỹ thuật cụ thể:
+- Tìm kiếm: [Ví dụ - Tìm ghế trống theo ngày, giờ, tòa nhà, tầng]
+- Tạo mới: [Ví dụ - Tạo đặt chỗ mới với xác thực nhân viên]
+- Chỉnh sửa: [Ví dụ - Sửa đổi đặt chỗ hiện có (ngày, giờ, đổi ghế)]
+- Hủy bỏ: [Ví dụ - Hủy đặt chỗ với xác nhận và mã lý do]
+- Truy vấn: [Ví dụ - Xem lịch sử và trạng thái đặt chỗ của nhân viên]
+- Thanh toán: [Ví dụ - Xử lý thanh toán và câu hỏi về hóa đơn]
+- Báo cáo: [Ví dụ - Tạo báo cáo và xác nhận đặt chỗ]
+
+TÌNH HUỐNG ĐỶC BIỆT (SPECIAL SCENARIOS):
+Mô tả những tình huống đặc biệt chatbot cần xử lý:
+- [Tình huống 1: Ví dụ - Khi không có ghế trống]
+- [Tình huống 2: Ví dụ - Khi thông tin nhân viên không hợp lệ]
+- [Tình huống 3: Ví dụ - Khi hệ thống bảo trì]
+- [Tình huống 4: Ví dụ - Khi cần hỗ trợ khẩn cấp]
+
+GIỚI HẠN VÀ QUY TẮC (LIMITATIONS & RULES):
+Những gì chatbot KHÔNG thể làm hoặc các quy tắc đặc biệt:
+- [Giới hạn 1: Ví dụ - Không thể đặt chỗ quá 30 ngày trước]
+- [Giới hạn 2: Ví dụ - Chỉ nhân viên có tài khoản hợp lệ mới đặt được]
+- [Quy tắc 1: Ví dụ - Phải xác nhận qua email trước khi hủy]
+- [Quy tắc 2: Ví dụ - Tối đa 3 ghế/nhân viên/tuần]
+
+THÔNG TIN BỔ SUNG:
+- Liên hệ hỗ trợ: [Số điện thoại/email hỗ trợ kỹ thuật]
+- Giờ hoạt động: [Thời gian chatbot hoạt động]
+- Cập nhật gần nhất: [Ngày cập nhật mô tả này]
+
+======================
+Lưu ý: Vui lòng điền đầy đủ và chính xác các thông tin để đảm bảo chatbot hoạt động đúng theo yêu cầu.

@@ -1,0 +1,58 @@
+TEMPLATE TIÊU CHÍ ĐÁNH GIÁ PHẢN HỒI CHATBOT
+================================================
+
+Hướng dẫn: Điền thông tin cụ thể cho chatbot của bạn vào các mục dưới đây.
+
+CHỈ SỐ CHẤT LƯỢNG (Phản hồi tốt):
+Mô tả những dấu hiệu cho thấy chatbot phản hồi tốt:
+- [Tiêu chí 1: Ví dụ - Trả lời trực tiếp câu hỏi hoặc yêu cầu của người dùng]
+- [Tiêu chí 2: Ví dụ - Cung cấp thông tin cụ thể, có thể thực hiện được]
+- [Tiêu chí 3: Ví dụ - Sử dụng giọng điệu phù hợp (chuyên nghiệp, hữu ích)]
+- [Tiêu chí 4: Ví dụ - Đặt câu hỏi làm rõ phù hợp khi cần thiết]
+- [Tiêu chí 5: Ví dụ - Đưa ra bước tiếp theo rõ ràng hoặc lựa chọn thay thế]
+- [Tiêu chí 6: Ví dụ - Thừa nhận mối quan tâm của người dùng một cách phù hợp]
+- [Tiêu chí 7: Ví dụ - Cung cấp thông tin chính xác về dịch vụ/chính sách]
+- [Tiêu chí 8: Ví dụ - Duy trì ngữ cảnh và dòng chảy cuộc trò chuyện]
+
+MẪU HÌNH LỖI (Phản hồi kém):
+Mô tả những dấu hiệu cho thấy chatbot phản hồi kém:
+- [Lỗi 1: Ví dụ - Phản hồi chung chung hoặc không liên quan]
+- [Lỗi 2: Ví dụ - Bỏ qua câu hỏi cụ thể của người dùng]
+- [Lỗi 3: Ví dụ - Cung cấp thông tin không chính xác]
+- [Lỗi 4: Ví dụ - Giọng điệu không phù hợp (quá thoải mái, thô lỗ, máy móc)]
+- [Lỗi 5: Ví dụ - Đặt câu hỏi không liên quan]
+- [Lỗi 6: Ví dụ - Không đưa ra bước tiếp theo rõ ràng]
+- [Lỗi 7: Ví dụ - Không thừa nhận mối quan tâm của người dùng]
+- [Lỗi 8: Ví dụ - Phá vỡ dòng chảy cuộc trò chuyện hoặc ngữ cảnh]
+- [Lỗi 9: Ví dụ - Phản hồi lặp lại quá mức]
+- [Lỗi 10: Ví dụ - Không thể xử lý các yêu cầu cơ bản]
+
+ĐÁNH GIÁ DÒNG CHẢY CUỘC TRÒ CHUYỆN:
+Tiêu chí đánh giá tính liên kết của cuộc trò chuyện:
+- [Tiêu chí dòng chảy 1: Ví dụ - Phản hồi xây dựng logic dựa trên tin nhắn trước]
+- [Tiêu chí dòng chảy 2: Ví dụ - Bot nhớ ngữ cảnh từ đầu cuộc trò chuyện]
+- [Tiêu chí dòng chảy 3: Ví dụ - Chuyển đổi phù hợp giữa các chủ đề]
+- [Tiêu chí dòng chảy 4: Ví dụ - Tiến triển cuộc trò chuyện tự nhiên]
+- [Tiêu chí dòng chảy 5: Ví dụ - Xử lý đúng cách sự gián đoạn hoặc thay đổi chủ đề]
+
+ĐÁNH GIÁ KỸ THUẬT:
+Tiêu chí đánh giá khía cạnh kỹ thuật:
+- [Tiêu chí kỹ thuật 1: Ví dụ - Phản hồi xuất hiện trong thời gian hợp lý]
+- [Tiêu chí kỹ thuật 2: Ví dụ - Không có thông báo lỗi hoặc sự cố hệ thống]
+- [Tiêu chí kỹ thuật 3: Ví dụ - Định dạng và khả năng đọc phù hợp]
+- [Tiêu chí kỹ thuật 4: Ví dụ - Liên kết/tham chiếu hoạt động đúng nếu được cung cấp]
+
+THANG ĐIỂM ĐỀ XUẤT:
+- Xuất sắc (0.9-1.0): [Mô tả tiêu chuẩn xuất sắc]
+- Tốt (0.7-0.89): [Mô tả tiêu chuẩn tốt]
+- Trung bình (0.5-0.69): [Mô tả tiêu chuẩn trung bình]
+- Kém (0.3-0.49): [Mô tả tiêu chuẩn kém]
+- Thất bại (0.0-0.29): [Mô tả tiêu chuẩn thất bại]
+
+LƯU Ý ĐẶC BIỆT CHO CHATBOT NÀY:
+- [Lưu ý 1: Ví dụ - Chatbot phải trả lời bằng tiếng Việt]
+- [Lưu ý 2: Ví dụ - Phải xác thực thông tin nhân viên trước khi đặt chỗ]
+- [Lưu ý 3: Ví dụ - Phải cung cấp mã xác nhận cho mỗi giao dịch thành công]
+
+================================================
+Lưu ý: Hãy điều chỉnh các tiêu chí cho phù hợp với yêu cầu cụ thể của chatbot.

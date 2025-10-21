@@ -1,0 +1,97 @@
+TEMPLATE QUY TRÌNH CHATBOT (WORKFLOW)
+=====================================
+
+Hướng dẫn: Sao chép template này để tạo file workflow cho từng chức năng chính của chatbot.
+
+TÊN FILE: [tên_chức_năng]_workflow.txt
+Ví dụ: booking_workflow.txt, cancellation_workflow.txt, support_workflow.txt
+
+=====================================
+
+QUY TRÌNH: [TÊN QUY TRÌNH]
+Ví dụ: ĐỶT CHỖ NGỒI, HỦY ĐẶT CHỖ, HỖ TRỢ KHÁCH HÀNG
+
+MÔ TẢ TỔNG QUAN:
+[Mô tả ngắn gọn mục đích và kết quả mong đợi của quy trình này]
+
+ĐIỀU KIỆN TIÊN QUYẾT:
+- [Điều kiện 1: Ví dụ - Người dùng phải có tài khoản nhân viên hợp lệ]
+- [Điều kiện 2: Ví dụ - Hệ thống đặt chỗ phải hoạt động bình thường]
+- [Điều kiện 3: Ví dụ - Phải trong giờ làm việc]
+
+CÁC GIAI ĐOẠN CHÍNH:
+
+GIAI ĐOẠN 1: [TÊN GIAI ĐOẠN]
+Mô tả: [Mục tiêu của giai đoạn này]
+Hành động của người dùng:
+- [Hành động 1: Ví dụ - Chào hỏi và nêu yêu cầu đặt chỗ]
+- [Hành động 2: Ví dụ - Cung cấp thông tin cơ bản]
+
+Phản hồi mong đợi của chatbot:
+- [Phản hồi 1: Ví dụ - Chào đón và xác nhận hiểu yêu cầu]
+- [Phản hồi 2: Ví dụ - Yêu cầu thông tin tài khoản nhân viên]
+
+Tiêu chí hoàn thành:
+- [Tiêu chí 1: Ví dụ - Bot đã thu thập được ID nhân viên]
+- [Tiêu chí 2: Ví dụ - Bot xác nhận thông tin hợp lệ]
+
+GIAI ĐOẠN 2: [TÊN GIAI ĐOẠN]
+Mô tả: [Mục tiêu của giai đoạn này]
+Hành động của người dùng:
+- [Hành động 1]
+- [Hành động 2]
+
+Phản hồi mong đợi của chatbot:
+- [Phản hồi 1]
+- [Phản hồi 2]
+
+Tiêu chí hoàn thành:
+- [Tiêu chí 1]
+- [Tiêu chí 2]
+
+GIAI ĐOẠN 3: [TÊN GIAI ĐOẠN]
+[Lặp lại cấu trúc như trên cho các giai đoạn khác]
+
+GIAI ĐOẠN 4: [HOÀN THÀNH]
+Mô tả: Kết thúc quy trình và xác nhận thành công
+Phản hồi cuối cùng của chatbot:
+- [Xác nhận hoàn thành]
+- [Cung cấp mã tham chiếu/ID giao dịch]
+- [Hướng dẫn bước tiếp theo nếu có]
+
+KẾT QUẢ MONG MUỐN:
+- [Kết quả 1: Ví dụ - Đặt chỗ thành công với mã xác nhận]
+- [Kết quả 2: Ví dụ - Người dùng nhận được email xác nhận]
+- [Kết quả 3: Ví dụ - Thông tin được lưu vào hệ thống]
+
+TÌNH HUỐNG NGOẠI LỆ:
+1. [Tình huống 1: Ví dụ - Thông tin nhân viên không hợp lệ]
+   - Phản hồi của bot: [Cách xử lý]
+   - Hành động tiếp theo: [Bước tiếp theo]
+
+2. [Tình huống 2: Ví dụ - Không có ghế trống]
+   - Phản hồi của bot: [Cách xử lý]
+   - Hành động tiếp theo: [Bước tiếp theo]
+
+3. [Tình huống 3: Ví dụ - Lỗi hệ thống]
+   - Phản hồi của bot: [Cách xử lý]
+   - Hành động tiếp theo: [Bước tiếp theo]
+
+THÔNG TIN BỔ SUNG:
+- Thời gian dự kiến: [Ví dụ - 3-5 phút]
+- Số bước tối thiểu: [Ví dụ - 4 bước]
+- Số bước tối đa: [Ví dụ - 8 bước]
+- Mức độ phức tạp: [Đơn giản/Trung bình/Phức tạp]
+
+CÂU LỆNH TEST MẪU:
+Các câu nói của người dùng để test workflow này:
+- [Câu 1: Ví dụ - "Xin chào, tôi muốn đặt chỗ ngồi"]
+- [Câu 2: Ví dụ - "Tôi cần đặt chỗ cho nhân viên EMP001"]
+- [Câu 3: Ví dụ - "Có ghế nào trống vào tuần sau không?"]
+
+=====================================
+Lưu ý: 
+- Mỗi workflow nên có 3-6 giai đoạn chính
+- Mỗi giai đoạn nên có tiêu chí hoàn thành rõ ràng
+- Luôn bao gồm các tình huống ngoại lệ
+- Cung cấp câu lệnh test cụ thể
