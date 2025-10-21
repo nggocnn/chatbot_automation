@@ -36,12 +36,13 @@ BOT_MSG_SELECTOR = "div.markdown-view, div[role='article'], [data-testid='assist
 class BaseTester:
     """Base seat booking chatbot tester"""
     
-    def __init__(self):
+    def __init__(self, headless=False):
         # Configuration
         self.model_name = os.getenv("OPENAI_LLM_MODEL", "GPT-4o-mini")
         self.api_key = os.getenv("OPENAI_LLM_API_KEY")
         self.max_expected_length = int(os.getenv("EXPECTED_RESPONSE_MAX_LENGTH", "200"))
         self.max_turns = int(os.getenv("MAX_TURNS_PER_WORKFLOW", "5"))
+        self.headless = headless
         
         # Initialize components
         self.prompt_manager = PromptManager()
@@ -58,18 +59,44 @@ class BaseTester:
             "model": self.model_name,
             "max_turns": self.max_turns,
             "language_support": True,
-            "seat_booking_domain": True
+            "seat_booking_domain": True,
+            "headless": self.headless
         }
         
-        logger.info(f"Tester initialized - Model: {self.model_name}")
+        mode = "headless" if self.headless else "visible"
+        logger.info(f"Tester initialized - Model: {self.model_name} ({mode} mode)")
     
+    def get_browser_config(self):
+        """Get browser configuration based on mode"""
+        if self.headless:
+            return {
+                "headless": True,
+                "args": [
+                    "--no-sandbox",
+                    "--disable-dev-shm-usage",
+                    "--disable-gpu",
+                    "--disable-web-security"
+                ]
+            }
+        else:
+            # Get screen dimensions for visible mode
+            screen_width, screen_height = get_screen_size()
+            browser_width = min(1400, int(screen_width * 0.7))
+            browser_height = min(900, int(screen_height * 0.8))
+            return {
+                "headless": False,
+                "slow_mo": 1000,
+                "args": [f"--window-size={browser_width},{browser_height}"]
+            }
+
     def open_chat(self, page: Page):
         """Open and initialize the chat interface"""
         chat_url = os.getenv("CHAT_URL")
         if not chat_url:
             raise RuntimeError("CHAT_URL not configured")
         
-        logger.info(f"Opening chat: {chat_url}")
+        mode = "headless" if self.headless else "visible"
+        logger.info(f"Opening chat ({mode}): {chat_url}")
         try:
             page.goto(chat_url, wait_until="networkidle", timeout=60000)
         except Exception as e:
@@ -99,6 +126,10 @@ class BaseTester:
         if not interface_found:
             logger.warning("Could not find standard chat interface, proceeding anyway")
         
+        # Debug page structure
+        logger.info("Analyzing page structure...")
+        self.debug_page_structure(page)
+        
         try:
             self._wait_for_initial_greeting(page)
             logger.info("Chat interface ready")
@@ -106,6 +137,43 @@ class BaseTester:
             logger.warning(f"Initial greeting timeout: {e}")
             logger.warning("Proceeding with test anyway")
     
+    def debug_page_structure(self, page: Page):
+        """Debug method to analyze page structure"""
+        logger.info("=== PAGE STRUCTURE ANALYSIS ===")
+        logger.info(f"Title: {page.title()}")
+        logger.info(f"URL: {page.url}")
+        
+        try:
+            # Look for any form elements
+            forms = page.locator("form").all()
+            logger.info(f"Found {len(forms)} form elements")
+            
+            # Look for any interactive elements
+            inputs = page.locator("input, textarea, [contenteditable], [role='textbox']").all()
+            logger.info(f"Found {len(inputs)} interactive elements")
+            
+            for i, element in enumerate(inputs[:10]):  # First 10
+                try:
+                    tag = element.evaluate("el => el.tagName.toLowerCase()")
+                    attrs = {
+                        'tag': tag,
+                        'type': element.get_attribute('type'),
+                        'placeholder': element.get_attribute('placeholder'),
+                        'class': element.get_attribute('class'),
+                        'id': element.get_attribute('id'),
+                        'role': element.get_attribute('role'),
+                        'visible': element.is_visible(),
+                        'enabled': element.is_enabled()
+                    }
+                    logger.info(f"Element {i+1}: {attrs}")
+                except Exception as e:
+                    logger.debug(f"Error analyzing element {i+1}: {e}")
+                    
+        except Exception as e:
+            logger.error(f"Error in page structure analysis: {e}")
+        
+        logger.info("=== END PAGE ANALYSIS ===")
+
     def _wait_for_initial_greeting(self, page: Page, timeout_ms: int = 45000):
         """Wait for chatbot's initial greeting"""
         page.wait_for_selector(BOT_MSG_SELECTOR, timeout=timeout_ms)
@@ -126,23 +194,85 @@ class BaseTester:
     
     def _send_message_and_get_reply(self, page: Page, message: str) -> tuple[str, int]:
         """Send a message and get the chatbot's reply with timing"""
-        # Find chat input
+        # Find chat input with comprehensive selectors
         input_selectors = [
             "textarea.box-enter-msg",
             "textarea[placeholder*='message' i]",
             "[role='textbox']",
             "[contenteditable='true']",
-            "textarea"
+            "textarea",
+            "input[type='text']",
+            ".chat-input",
+            "#message-input",
+            ".message-input",
+            "input[placeholder*='message' i]",
+            ".input-field textarea",
+            ".chat-container textarea",
+            ".message-container input"
         ]
         
         input_box = None
-        for selector in input_selectors:
-            elements = page.locator(selector)
-            if elements.count() > 0:
-                input_box = elements.first
-                break
+        logger.debug("Searching for chat input element...")
+        
+        # Debug: Log page title and URL for context
+        logger.debug(f"Page title: {page.title()}")
+        logger.debug(f"Page URL: {page.url}")
+        
+        for i, selector in enumerate(input_selectors):
+            try:
+                elements = page.locator(selector)
+                count = elements.count()
+                logger.debug(f"Selector {i+1}/{len(input_selectors)} '{selector}': found {count} elements")
+                
+                if count > 0:
+                    # Check if element is visible and enabled
+                    first_element = elements.first
+                    if first_element.is_visible() and first_element.is_enabled():
+                        input_box = first_element
+                        logger.info(f"Found chat input using selector: {selector}")
+                        break
+                    else:
+                        logger.debug(f"Element found but not visible/enabled for selector: {selector}")
+            except Exception as e:
+                logger.debug(f"Error checking selector '{selector}': {e}")
+                continue
         
         if not input_box:
+            # Debug: Try to log page structure
+            logger.error("Could not find chat input element. Page structure analysis:")
+            try:
+                # Check for common input patterns
+                all_inputs = page.locator("input").all()
+                logger.debug(f"Found {len(all_inputs)} input elements")
+                for i, inp in enumerate(all_inputs[:10]):  # Limit to first 10
+                    try:
+                        attrs = {
+                            'type': inp.get_attribute('type'),
+                            'placeholder': inp.get_attribute('placeholder'),
+                            'class': inp.get_attribute('class'),
+                            'id': inp.get_attribute('id'),
+                            'visible': inp.is_visible()
+                        }
+                        logger.debug(f"Input {i+1}: {attrs}")
+                    except:
+                        pass
+                
+                all_textareas = page.locator("textarea").all()
+                logger.debug(f"Found {len(all_textareas)} textarea elements")
+                for i, ta in enumerate(all_textareas[:5]):  # Limit to first 5
+                    try:
+                        attrs = {
+                            'placeholder': ta.get_attribute('placeholder'),
+                            'class': ta.get_attribute('class'),
+                            'id': ta.get_attribute('id'),
+                            'visible': ta.is_visible()
+                        }
+                        logger.debug(f"Textarea {i+1}: {attrs}")
+                    except:
+                        pass
+            except Exception as debug_error:
+                logger.debug(f"Error in page structure analysis: {debug_error}")
+            
             raise RuntimeError("Could not find chat input element")
         
         # Count existing messages
@@ -201,6 +331,9 @@ class BaseTester:
         
         logger.info(f"Testing workflow: {workflow_name}")
         logger.info(f"Test ID: {test_id}")
+        
+        # Open chat interface first
+        self.open_chat(page)
         
         # Start conversation session
         session_id = self.conversation_manager.start_workflow_test(workflow_name)

@@ -3,7 +3,7 @@ from functools import lru_cache
 import logging
 
 from openai import OpenAI
-from sentence_transformers import SentenceTransformer
+# from sentence_transformers import SentenceTransformer
 from sklearn.metrics.pairwise import cosine_similarity
 import numpy as np
 
@@ -28,12 +28,12 @@ def _get_embedding_client():
         )
     return embedding_client
 
-def _get_sentence_model():
-    """Lazy initialization of sentence transformer model"""
-    global model
-    if model is None:
-        model = SentenceTransformer('sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2')
-    return model
+# def _get_sentence_model():
+#     """Lazy initialization of sentence transformer model"""
+#     global model
+#     if model is None:
+#         model = SentenceTransformer('sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2')
+#     return model
 
 @lru_cache(maxsize=10000)
 def get_openai_embedding(text: str):
@@ -49,18 +49,18 @@ def get_openai_embedding(text: str):
         logger.error(f"OpenAI embedding error: {e}")
         return None
 
-@lru_cache(maxsize=10000)
-def get_sentence_transformer_embedding(text: str):
-    """Get embedding using sentence-transformers"""
-    model_instance = _get_sentence_model()
-    return model_instance.encode([text])[0]
+# @lru_cache(maxsize=10000)
+# def get_sentence_transformer_embedding(text: str):
+#     """Get embedding using sentence-transformers"""
+#     model_instance = _get_sentence_model()
+#     return model_instance.encode([text])[0]
 
 def get_embedding(text: str):
     """Get text embedding using the configured method"""
     if USE_OPENAI_EMBEDDINGS:
         return get_openai_embedding(text)
-    else:
-        return get_sentence_transformer_embedding(text)
+    # else:
+    #     return get_sentence_transformer_embedding(text)
 
 def semantic_similarity(a: str, b: str) -> float:
     """

@@ -106,11 +106,11 @@ class ConversationManager:
     
     def _determine_workflow_type(self, workflow_name: str) -> WorkflowType:
         """Determine the workflow type from the workflow name"""
-        if 'booking' in workflow_name.lower() or 'book' in workflow_name.lower():
+        if 'booking' in workflow_name.lower():
             return WorkflowType.BOOK_SEAT
-        elif 'search' in workflow_name.lower() or 'available' in workflow_name.lower():
+        elif 'search' in workflow_name.lower():
             return WorkflowType.SEARCH_AVAILABLE
-        elif 'return' in workflow_name.lower() or 'trả' in workflow_name.lower():
+        elif 'return' in workflow_name.lower():
             return WorkflowType.RETURN_SEAT
         else:
             logger.warning(f"Fallback: Unknown workflow type for '{workflow_name}', defaulting to BOOK_SEAT")

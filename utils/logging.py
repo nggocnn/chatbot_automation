@@ -36,7 +36,7 @@ def setup_colored_logging():
     # Setup console handler with colors
     console_handler = logging.StreamHandler(sys.stdout)
     console_handler.setFormatter(ColoredFormatter(
-        '%(levelname)-8s | %(name)-35s | %(message)s'
+        '%(levelname)-16s | %(name)-35s | %(message)s'
     ))
     
     # Configure root logger
